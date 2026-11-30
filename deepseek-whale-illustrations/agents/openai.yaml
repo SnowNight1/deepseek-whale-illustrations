@@ -1,0 +1,4 @@
+interface:
+  display_name: "鲸鱼娘正文配图"
+  short_description: "为中文文章与技术文档生成 Q 版鲸鱼娘手绘正文配图"
+  default_prompt: "使用 $deepseek-whale-illustrations 为这段内容制作鲸鱼娘正文配图。"
